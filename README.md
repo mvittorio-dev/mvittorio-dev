@@ -32,13 +32,24 @@ I build open, tested and reusable tools that turn free satellite, sensor and adm
 | [**justice-ml-audit**](https://github.com/mvittorio-dev/justice-ml-audit) | Hotspot forecasting (PAI/PEI), the predictive-policing feedback loop and a fix, risk-tool fairness audits |
 | [**ambient-population-citations**](https://github.com/mvittorio-dev/ambient-population-citations) | Traffic citations → resident vs. transit population → the right denominator for crime rates |
 
+## 🛢️ Oil and gas
+
+| Repository | What it does |
+|---|---|
+| [**licensing-rounds-tracker**](https://github.com/mvittorio-dev/licensing-rounds-tracker) | Worldwide licensing rounds and lease sales, onshore and offshore: deadlines, awards, competition, with a link to the official source for every entry |
+| [**oil-gas-leak-watch**](https://github.com/mvittorio-dev/oil-gas-leak-watch) | Leak monitoring from satellites: Sentinel-2 methane plumes and emission rates, TROPOMI hotspots, Sentinel-1 oil slicks, open and commercial detections |
+| [**prospect-hub**](https://github.com/mvittorio-dev/prospect-hub) | Self-hosted app for teams to share and version prospects: Monte Carlo volumes, chance of success, EMV, portfolio, audit trail |
+| [**well-log-toolkit**](https://github.com/mvittorio-dev/well-log-toolkit) | Read LAS files, QC, petrophysics (Vsh, porosity, Archie Sw, Pickett, net pay) and **blind-well** ML facies prediction |
+| [**flaring-methane-watch**](https://github.com/mvittorio-dev/flaring-methane-watch) | VIIRS Nightfire flare catalogue, volume, CO₂ and methane slip, routine-flaring compliance |
+| [**subsurface-prospectivity**](https://github.com/mvittorio-dev/subsurface-prospectivity) | Oil, gas, geothermal and mineral prospectivity with **spatial block cross-validation** |
+
+The first four connect to **ArcGIS Pro, QGIS and GeoLibre** through an OGC API feature service, plug-ins and GIS file exports.
+
 ## 🌍 Energy, environment and population
 
 | Repository | What it does |
 |---|---|
 | [**solar-siting**](https://github.com/mvittorio-dev/solar-siting) | Ground-mount siting (DEM, irradiation, LCOE, AHP, ML) and **rooftop potential** from LiDAR |
-| [**flaring-methane-watch**](https://github.com/mvittorio-dev/flaring-methane-watch) | VIIRS Nightfire flare catalogue, volume, CO₂ and methane slip, routine-flaring compliance |
-| [**subsurface-prospectivity**](https://github.com/mvittorio-dev/subsurface-prospectivity) | Oil, gas, geothermal and mineral prospectivity with **spatial block cross-validation** |
 | [**dasymetric-mapping**](https://github.com/mvittorio-dev/dasymetric-mapping) | Population, energy and water from areal totals to grid cells; Degree of Urbanisation and population dynamics |
 
 ---
