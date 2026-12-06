@@ -16,6 +16,14 @@ Most of what is here turns free satellite, sensor and administrative data into s
 | [s1s2-small-objects](https://github.com/mvittorio-dev/s1s2-small-objects) | CFAR ship detection on Sentinel-1, RX detection on Sentinel-2, object features and SAR↔AIS fusion to find dark vessels |
 | [climate-data-fusion](https://github.com/mvittorio-dev/climate-data-fusion) | Download, QC, bias-correct and merge ERA5/CHIRPS/station data; triple collocation without ground truth |
 
+## GeoAI and foundation models
+
+| Repository | What it does |
+|---|---|
+| [geofm-italy](https://github.com/mvittorio-dev/geofm-italy) | Tests Earth-observation foundation models (AlphaEarth, Prithvi-EO-2.0, TerraMind) against raw Sentinel-2 on Italian soil carbon, landslides, land cover, solar farms and land take, scoring each in regions it never saw and with few labels |
+
+First results: AlphaEarth explains about a third of topsoil carbon variation in a part of Italy it was not trained on, where location alone fails, and it flags the May 2023 Emilia-Romagna landslides with an AUC of 0.98, but already 0.93 from the year *before* the rain. Short GeoAI sections in the other repos will reuse its evaluation code.
+
 ## National security and defence
 
 | Repository | What it does |
