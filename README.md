@@ -51,7 +51,7 @@ First results: AlphaEarth explains about a third of topsoil carbon variation in 
 | [flaring-methane-watch](https://github.com/mvittorio-dev/flaring-methane-watch) | VIIRS Nightfire flare catalogue, volume, CO₂ and methane slip, routine-flaring compliance |
 | [subsurface-prospectivity](https://github.com/mvittorio-dev/subsurface-prospectivity) | Oil, gas, geothermal and mineral prospectivity with spatial block cross-validation |
 
-The first four connect to ArcGIS Pro, QGIS and GeoLibre through an OGC API feature service, plug-ins and GIS file exports.
+Each has a TECHNICAL_NOTES.md with the method details, assumptions, worked examples and known limits. The first four connect to ArcGIS Pro, QGIS and GeoLibre through an OGC API feature service, plug-ins and GIS file exports.
 
 ## Energy, environment and population
 
@@ -64,7 +64,7 @@ The first four connect to ArcGIS Pro, QGIS and GeoLibre through an OGC API featu
 
 ### For students
 
-Every repository has a LEARNING.md: the questions and exercises I use when teaching with it, with pointers to the code, hands-on exercises whose results you can reproduce, and answer sketches to open after trying. They were written for my students, but anyone learning these methods is welcome to use them, and corrections or better answers are always welcome. A good place to start is [eo-change-detection](https://github.com/mvittorio-dev/eo-change-detection/blob/main/LEARNING.md) for remote sensing, [justice-ml-audit](https://github.com/mvittorio-dev/justice-ml-audit/blob/main/LEARNING.md) for machine learning and fairness, or [wargame-analytics](https://github.com/mvittorio-dev/wargame-analytics/blob/main/LEARNING.md) for modelling and simulation.
+The repositories outside the oil and gas section have a LEARNING.md: the questions and exercises I use when teaching with it, with pointers to the code, hands-on exercises whose results you can reproduce, and answer sketches to open after trying. They were written for my students, but anyone learning these methods is welcome to use them, and corrections or better answers are always welcome. A good place to start is [eo-change-detection](https://github.com/mvittorio-dev/eo-change-detection/blob/main/LEARNING.md) for remote sensing, [justice-ml-audit](https://github.com/mvittorio-dev/justice-ml-audit/blob/main/LEARNING.md) for machine learning and fairness, or [wargame-analytics](https://github.com/mvittorio-dev/wargame-analytics/blob/main/LEARNING.md) for modelling and simulation.
 
 ### How the repos are built
 
