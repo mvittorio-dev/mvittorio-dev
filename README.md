@@ -70,6 +70,4 @@ The repositories outside the oil and gas section have a LEARNING.md: the questio
 
 Each one runs right after install: it ships with data (synthetic data with a known right answer, unless real data can be included), a demo script, and tests that run on every push. Loaders point to free sources such as Copernicus, NASA, NOAA, USGS, ACLED and open government data. Validation uses spatial or temporal splits and simple baselines, because random splits flatter most models in these fields. Every README says what the method can and cannot support.
 
-I write this code with the help of AI tools, and the commit history says so.
-
-Contact: [mvittorio.dev@proton.me](mailto:mvittorio.dev@proton.me)
+I write this code with the help of AI tools.
