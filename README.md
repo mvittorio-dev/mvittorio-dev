@@ -12,6 +12,7 @@ Most of what is here turns free satellite, sensor and administrative data into s
 
 | Repository | What it does |
 |---|---|
+| [venice-lagoon-boats](https://github.com/mvittorio-dev/venice-lagoon-boats) | Small boats in the Venice lagoon from Sentinel-2, moving or standing, and what Sentinel-1 sees on the same days: the code for our *Remote Sensing* (2026) paper, plus an improved detector that finds 81% of the authors' annotated boats against 64% for the published rule |
 | [eo-change-detection](https://github.com/mvittorio-dev/eo-change-detection) | Sentinel-2/Landsat change detection: IR-MAD, CVA, burn severity and ML classifiers for disasters, construction, floods and deforestation |
 | [s1s2-small-objects](https://github.com/mvittorio-dev/s1s2-small-objects) | CFAR ship detection on Sentinel-1, RX detection on Sentinel-2, object features and SAR↔AIS fusion to find dark vessels |
 | [climate-data-fusion](https://github.com/mvittorio-dev/climate-data-fusion) | Download, QC, bias-correct and merge ERA5/CHIRPS/station data; triple collocation without ground truth |
@@ -64,7 +65,7 @@ Each has a TECHNICAL_NOTES.md with the method details, assumptions, worked examp
 
 ### For students
 
-The repositories outside the oil and gas section have a LEARNING.md: the questions and exercises I use when teaching with it, with pointers to the code, hands-on exercises whose results you can reproduce, and answer sketches to open after trying. They were written for my students, but anyone learning these methods is welcome to use them, and corrections or better answers are always welcome. A good place to start is [eo-change-detection](https://github.com/mvittorio-dev/eo-change-detection/blob/main/LEARNING.md) for remote sensing, [justice-ml-audit](https://github.com/mvittorio-dev/justice-ml-audit/blob/main/LEARNING.md) for machine learning and fairness, or [wargame-analytics](https://github.com/mvittorio-dev/wargame-analytics/blob/main/LEARNING.md) for modelling and simulation.
+Most repositories outside the oil and gas section have a LEARNING.md: the questions and exercises I use when teaching with it, with pointers to the code, hands-on exercises whose results you can reproduce, and answer sketches to open after trying. They were written for my students, but anyone learning these methods is welcome to use them, and corrections or better answers are always welcome. A good place to start is [eo-change-detection](https://github.com/mvittorio-dev/eo-change-detection/blob/main/LEARNING.md) for remote sensing, [justice-ml-audit](https://github.com/mvittorio-dev/justice-ml-audit/blob/main/LEARNING.md) for machine learning and fairness, or [wargame-analytics](https://github.com/mvittorio-dev/wargame-analytics/blob/main/LEARNING.md) for modelling and simulation.
 
 ### How the repos are built
 
