@@ -40,6 +40,7 @@ First results: AlphaEarth explains about a third of topsoil carbon variation in 
 |---|---|
 | [justice-ml-audit](https://github.com/mvittorio-dev/justice-ml-audit) | Hotspot forecasting (PAI/PEI), the predictive-policing feedback loop and a fix, risk-tool fairness audits |
 | [ambient-population-citations](https://github.com/mvittorio-dev/ambient-population-citations) | Traffic citations → resident vs. transit population → the right denominator for crime rates |
+| [trafficking-ads-to-crypto](https://github.com/mvittorio-dev/trafficking-ads-to-crypto) | From dark-web ads to crypto payments: a counter-trafficking pipeline (text-only crawl, ad indicators, linked ads, wallet clustering and tracing to exchanges), shown on synthetic data |
 
 ## Oil and gas
 
